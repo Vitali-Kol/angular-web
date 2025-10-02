@@ -1,0 +1,11 @@
+<app-input (taskAdded)="handleTaskAdded($event)"></app-input>
+
+<app-filter
+  [currentFilter]="currentFilter"
+  (filterChanged)="handleFilterChanged($event)">
+</app-filter>
+
+<app-list
+  [tasks]="visibleTasks"
+  (taskToggled)="handleTaskToggled($event)">
+</app-list>

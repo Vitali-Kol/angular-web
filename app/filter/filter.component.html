@@ -1,0 +1,14 @@
+<div>
+	<button type="button"
+			[ngClass]="{ active: currentFilter === 'all' }"
+			(click)="onFilterClick('all')">All</button>
+  
+	<button type="button"
+			[ngClass]="{ active: currentFilter === 'active' }"
+			(click)="onFilterClick('active')">Active</button>
+  
+	<button type="button"
+			[ngClass]="{ active: currentFilter === 'completed' }"
+			(click)="onFilterClick('completed')">Completed</button>
+  </div>
+  

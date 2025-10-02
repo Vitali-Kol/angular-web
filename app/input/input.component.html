@@ -1,0 +1,4 @@
+<input #taskInput placeholder="Введите задачу">
+<button type="button" (click)="addTask(taskInput.value); taskInput.value = ''">
+  Добавить
+</button>
